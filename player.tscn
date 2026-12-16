@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://pgkmsn1gae6d"]
+
+[node name="player" type="Node3D" unique_id=1969007497]
+
+[node name="CSGBox3D" type="CSGBox3D" parent="." unique_id=154322716]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.49881, 0, -7.9058228)
+size = Vector3(27.54132, 1, 27.44983)
