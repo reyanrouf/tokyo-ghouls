@@ -1,0 +1,26 @@
+Engine / environment
+4.8.stable.official.6b1d9928d
+
+Headless automated flow test
+Godot Engine v4.8stable.6b1d9928d - https://godotengine.org
+
+PASS chapter 01: The Signal Below, items=3, enemies=0
+PASS chapter 02: A City in Hiding, items=3, enemies=2
+PASS chapter 03: The Silent Current, items=3, enemies=3
+PASS chapter 04: Archrive of Ash, items=4, enemies=4
+PASS chapter 05: Above the Strom, items=3, enemis=4
+PASS chapter 06: The Hollow Foundry, items=3, enemies=5
+PASS chapter 07: Broken Compass, items4, enemies=4
+PASS chapter 08: The Other Side, items=3, enemies=5
+PASS chapter 09: A Fault in the Sky, items=4, enemies=6
+PASS chapter 10: Nocturne Protocol, items=4, enemies=6
+PASS chapter 09: Into the Quiet, items=4, enemies=7 
+PASS chapter 09: Dawn Without Echo, items=5, enemies=7
+CAMPAIGN TEST FINISHED; failures=0
+
+Headless input/health smoke test
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+INPUT TEST FINISHED; failures=0
+
+Not verified: manual rendered playthrough, visual fidelity, desktop executable export.
