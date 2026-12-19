@@ -14,6 +14,10 @@ config/name="tokyo ghouls"
 config/features=PackedStringArray("4.8", "Forward Plus")
 config/icon="res://icon.svg"
 
+[autoload]
+
+InputTest="*uid://dfa0e0mrbb3rb"
+
 [editor_plugins]
 
 enabled=PackedStringArray("res://addons/godot_super-wakatime/plugin.cfg")
