@@ -1,3 +1,6 @@
 [gd_scene format=3 uid="uid://cddra5yn7yka7"]
 
+[sub_resource type="GDScript" id="GDScript_wjgv3"]
+
 [node name="Chapter01" type="Node2D" unique_id=1012080095]
+script = SubResource("GDScript_wjgv3")
